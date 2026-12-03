@@ -12,7 +12,7 @@ function Cookies() {
           </p>
 
           <p className="cookies__content__date">
-            Ostatnia aktualizacja: 28.09.2026
+            Ostatnia aktualizacja: 3.12.2026
           </p>
 
             <div className="about__divider" /> 
@@ -32,9 +32,9 @@ function Cookies() {
             </p>
 
             <p className="cookies__content__article__text">
-              <strong>[IMIĘ I NAZWISKO / PEŁNA NAZWA FIRMY]</strong><br />
-              <strong>[ADRES SIEDZIBY]</strong><br />
-              NIP: <strong>[NIP]</strong><br />
+              <strong>Kamil Niemiec / KAND.studio Kamil Niemiec</strong><br />
+              <strong>ul. Radość 38, 38-220 Dębowiec</strong><br />
+              NIP: <strong>6852343923</strong><br />
               e-mail: <strong> projekt@kandstudio.pl</strong>
             </p>
 
